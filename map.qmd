@@ -1,0 +1,11 @@
+---
+title: "Dirty Condition heat map"
+pagetitle: "Map"
+toc: false
+page-layout: full
+---
+
+<p class="map-help"><i class="bi bi-info-circle-fill"></i> Drag to pan and scroll (or use the + / − buttons) to zoom: brighter colors mean more Dirty Condition requests.
+<a href="dirty_condition_heatmap.html" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Open the map in a new tab</a></p>
+
+<iframe class="map-frame" src="dirty_condition_heatmap.html" title="Heat map of Dirty Condition 311 requests in New York City, 2025" loading="lazy" allowfullscreen></iframe>

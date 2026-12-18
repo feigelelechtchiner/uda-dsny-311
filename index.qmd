@@ -1,0 +1,99 @@
+---
+pagetitle: "DSNY 311 Service Requests in New York City, 2025"
+toc: false
+page-layout: full
+---
+
+```{=html}
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-kicker"><i class="bi bi-trash3-fill"></i> Urban Data Analytics · Final Project</p>
+    <h1 class="hero-title">DSNY 311 Service Requests in New York City, 2025</h1>
+    <p class="hero-lead">
+      This project looks at every 311 service request routed to the NYC Department of Sanitation (DSNY)
+      in 2025 (<strong>326,780 requests</strong>) and asks when New Yorkers report sanitation problems,
+      where those reports concentrate, and whether the number of requests in a census tract is related
+      to median household income, housing density and borough once the tract's population is taken into account.
+    </p>
+    <div class="hero-buttons">
+      <a class="btn btn-hero-primary btn-lg" href="map.html"><i class="bi bi-map-fill"></i> Open the map</a>
+      <a class="btn btn-hero-outline btn-lg" href="UDA_Final_DSNY_311_Clean.html"><i class="bi bi-journal-code"></i> Read the notebook</a>
+    </div>
+    <p class="hero-byline">by Feigele Lechtchiner</p>
+  </div>
+</section>
+
+<div class="feature-grid">
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-clock-history"></i></div>
+    <h3>When</h3>
+    <p>Monthly, hourly and weekday patterns of the top complaint types. Dirty Condition reports peak in summer and on weekday mornings.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-geo-alt-fill"></i></div>
+    <h3>Where</h3>
+    <p>Requests joined to 2,324 census tracts and shown on interactive Folium maps: a heat map, tract choropleths and a bivariate map.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-bar-chart-line-fill"></i></div>
+    <h3>Why</h3>
+    <p>A log-linear ANCOVA tests income, housing density and borough while controlling for population, with interaction and outlier checks.</p>
+  </div>
+</div>
+```
+
+## <i class="bi bi-image"></i> Preview
+
+<a href="map.html" class="preview-link">
+  <img src="images/map_preview.png" class="preview-img" alt="Heat map of Dirty Condition 311 requests in New York City, 2025">
+</a>
+
+<p class="preview-caption">Heat map of the 61,047 Dirty Condition requests made in 2025. Click the image to open the interactive map.</p>
+
+## <i class="bi bi-lightbulb-fill"></i> What you will learn
+
+- **When** sanitation problems get reported: seasonal, weekday and hour-of-day patterns for the five largest DSNY complaint types.
+- **Where** reports concentrate, from a citywide heat map down to individual census tracts.
+- **How income, housing density and borough relate** to the number of requests in a tract once population is accounted for, using ANCOVA.
+- **Whether the relationship differs by borough**, tested with interaction terms, and whether outliers change the conclusions.
+- **How to build the analysis** in Python with pandas, GeoPandas, statsmodels, Plotly and Folium.
+
+## <i class="bi bi-database-fill"></i> Data
+
+| Dataset | Source | Used for |
+|---|---|---|
+| 311 Service Requests, 2020 to Present | [NYC Open Data](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9), filtered to Agency = DSNY, created 1 Jan – 31 Dec 2025 | All 326,780 requests: timing, complaint type and location |
+| NYC Census Tracts 2016–2020 (shapefile) | U.S. Census Bureau tract boundaries joined with ACS 5-year estimates | Tract population, median household income, housing units, commute mode, race and education |
+
+## <i class="bi bi-terminal-fill"></i> Run it yourself
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/uda-dsny-311.git
+   cd uda-dsny-311
+   ```
+
+2. **Create an environment and install the packages**
+
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+3. **Download the data** from NYC Open Data (DSNY requests for 2025) and the census tract shapefile, and set the file paths at the top of the notebook.
+
+4. **Run the notebook** in Jupyter or VS Code:
+
+   ```bash
+   jupyter lab UDA_Final_DSNY_311_Clean.ipynb
+   ```
+
+5. **Rebuild the website** with [Quarto](https://quarto.org/docs/get-started/):
+
+   ```bash
+   quarto render
+   ```
+
+   The site is written to `docs/`, which GitHub Pages serves.

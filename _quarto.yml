@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - map.qmd
+    - UDA_Final_DSNY_311_Clean.ipynb
+  resources:
+    - dirty_condition_heatmap.html
+    - images/
+
+website:
+  title: "DSNY 311 Requests, 2025"
+  description: "When, where and why New Yorkers report sanitation problems: 326,780 DSNY 311 requests in 2025."
+  site-url: "https://YOUR-USERNAME.github.io/uda-dsny-311/"
+  repo-url: "https://github.com/YOUR-USERNAME/uda-dsny-311"
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: '<i class="bi bi-house-door-fill"></i> Home'
+      - href: map.qmd
+        text: '<i class="bi bi-map-fill"></i> Map'
+      - href: UDA_Final_DSNY_311_Clean.ipynb
+        text: '<i class="bi bi-journal-code"></i> Notebook'
+    right:
+      - icon: github
+        href: "https://github.com/YOUR-USERNAME/uda-dsny-311"
+        aria-label: "GitHub repository"
+  page-footer:
+    left: |
+      Data: [311 Service Requests, 2020 to Present](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9) (NYC Open Data) ·
+      NYC Census Tracts 2016–2020 joined with ACS 5-year estimates (U.S. Census Bureau)
+    right: |
+      © 2026 Feigele Lechtchiner · Built with [Quarto](https://quarto.org/)
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true

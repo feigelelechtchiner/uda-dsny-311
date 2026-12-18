@@ -1,0 +1,24 @@
+# Data handling
+numpy
+pandas
+
+# Spatial data
+geopandas
+shapely
+
+# Charts
+matplotlib
+seaborn
+plotly
+
+# Interactive maps
+folium
+xyzservices
+
+# Statistics
+statsmodels
+scipy
+
+# Running the notebook and rendering with Quarto
+jupyter
+nbformat

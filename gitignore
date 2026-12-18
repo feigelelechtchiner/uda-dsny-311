@@ -1,0 +1,30 @@
+# ---- Quarto ----
+/.quarto/
+# (docs/ is NOT ignored: GitHub Pages serves the site from it)
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.jupyter/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+
+# ---- OS and editors ----
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+**/*.quarto_ipynb
