@@ -4,16 +4,16 @@
 
 **When do New Yorkers report sanitation problems, where do those reports concentrate, and does a tract's income, housing density or borough matter once population is taken into account?**
 
-[![Website](https://img.shields.io/badge/Website-Live-0b5d43?style=for-the-badge&logo=githubpages&logoColor=white)](https://YOUR-USERNAME.github.io/uda-dsny-311/)
-[![Map](https://img.shields.io/badge/Interactive-Map-f28c28?style=for-the-badge&logo=leaflet&logoColor=white)](https://YOUR-USERNAME.github.io/uda-dsny-311/map.html)
-[![Notebook](https://img.shields.io/badge/Read-Notebook-13866a?style=for-the-badge&logo=jupyter&logoColor=white)](https://YOUR-USERNAME.github.io/uda-dsny-311/UDA_Final_DSNY_311_Clean.html)
+[![Website](https://img.shields.io/badge/Website-Live-0b5d43?style=for-the-badge&logo=githubpages&logoColor=white)](https://feigelelechtchiner.github.io/uda-dsny-311/)
+[![Map](https://img.shields.io/badge/Interactive-Map-f28c28?style=for-the-badge&logo=leaflet&logoColor=white)](https://feigelelechtchiner.github.io/uda-dsny-311/map.html)
+[![Notebook](https://img.shields.io/badge/Read-Notebook-13866a?style=for-the-badge&logo=jupyter&logoColor=white)](https://feigelelechtchiner.github.io/uda-dsny-311/UDA_Final_DSNY_311_Clean.html)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Quarto](https://img.shields.io/badge/Built%20with-Quarto-75AADB?logo=quarto&logoColor=white)
 ![Folium](https://img.shields.io/badge/Maps-Folium-77B829?logo=leaflet&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Charts-Plotly-3F4F75?logo=plotly&logoColor=white)
 
-<a href="https://YOUR-USERNAME.github.io/uda-dsny-311/map.html">
+<a href="https://feigelelechtchiner.github.io/uda-dsny-311/map.html">
   <img src="images/map_preview.png" alt="Heat map of Dirty Condition 311 requests in New York City, 2025" width="85%">
 </a>
 
@@ -49,7 +49,7 @@ uda-dsny-311/
 
 ```bash
 # 1. Clone
-git clone https://github.com/YOUR-USERNAME/uda-dsny-311.git
+git clone https://github.com/feigelelechtchiner/uda-dsny-311.git
 cd uda-dsny-311
 
 # 2. Install the packages
