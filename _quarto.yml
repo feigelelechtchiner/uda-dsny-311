@@ -12,8 +12,8 @@ project:
 website:
   title: "DSNY 311 Requests, 2025"
   description: "When, where and why New Yorkers report sanitation problems: 326,780 DSNY 311 requests in 2025."
-  site-url: "https://YOUR-USERNAME.github.io/uda-dsny-311/"
-  repo-url: "https://github.com/YOUR-USERNAME/uda-dsny-311"
+  site-url: "https://feigelelechtchiner.github.io/uda-dsny-311/"
+  repo-url: "https://github.com/feigelelechtchiner/uda-dsny-311"
   page-navigation: true
   back-to-top-navigation: true
   navbar:
@@ -27,7 +27,7 @@ website:
         text: '<i class="bi bi-journal-code"></i> Notebook'
     right:
       - icon: github
-        href: "https://github.com/YOUR-USERNAME/uda-dsny-311"
+        href: "https://github.com/feigelelechtchiner/uda-dsny-311"
         aria-label: "GitHub repository"
   page-footer:
     left: |
